@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.aula.view.MeusLivrosController"
+            prefHeight="750.0" prefWidth="1000.0">
+    <children>
+        <VBox spacing="0.0"
+              AnchorPane.topAnchor="0.0" AnchorPane.bottomAnchor="0.0"
+              AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0">
+            <children>
+                <VBox style="-fx-background-color: linear-gradient(to bottom, #0f2027, #203a43, #2c5364);"
+                      spacing="10.0">
+                    <padding>
+                        <Insets top="25" right="30" bottom="25" left="30"/>
+                    </padding>
+                    <children>
+                        <Label text="&#x1F4D6; Meus Livros"
+                               style="-fx-font-size: 28px; -fx-font-weight: bold; -fx-text-fill: white;" />
+                        <Label text="Visualize seus empréstimos, reservas e gerencie seus livros"
+                               style="-fx-font-size: 14px; -fx-text-fill: rgba(255,255,255,0.7);" />
+                    </children>
+                </VBox>
+
+                <VBox spacing="20.0"
+                      style="-fx-background-color: #f0f2f5;">
+                    <padding>
+                        <Insets top="25" right="30" bottom="25" left="30"/>
+                    </padding>
+                    <children>
+                        <Label text="&#x1F4CB; Empréstimos Ativos"
+                               style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #2d3436;" />
+                        <TableView fx:id="emprestimosTable"
+                                   prefHeight="220.0"
+                                   style="-fx-background-color: white; -fx-background-radius: 10;">
+                            <columns>
+                                <TableColumn fx:id="empIdColumn" text="ID" prefWidth="40" />
+                                <TableColumn fx:id="empItemColumn" text="Item" prefWidth="250" />
+                                <TableColumn fx:id="empDataEmpColumn" text="Emprestado em" prefWidth="110" />
+                                <TableColumn fx:id="empDataExpColumn" text="Expira em" prefWidth="110" />
+                                <TableColumn fx:id="empRenovacaoColumn" text="Renovacoes" prefWidth="80" />
+                                <TableColumn fx:id="empAtivoColumn" text="Ativo" prefWidth="60" />
+                            </columns>
+                        </TableView>
+
+                        <Label text="&#x1F4CC; Minhas Reservas"
+                               style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #2d3436;" />
+                        <TableView fx:id="reservasTable"
+                                   prefHeight="180.0"
+                                   style="-fx-background-color: white; -fx-background-radius: 10;">
+                            <columns>
+                                <TableColumn fx:id="resIdColumn" text="ID" prefWidth="40" />
+                                <TableColumn fx:id="resItemColumn" text="Item" prefWidth="280" />
+                                <TableColumn fx:id="resDataColumn" text="Reservado em" prefWidth="110" />
+                                <TableColumn fx:id="resStatusColumn" text="Status" prefWidth="90" />
+                            </columns>
+                        </TableView>
+
+                        <HBox spacing="12.0" alignment="CENTER_LEFT">
+                            <children>
+                                <Button fx:id="renovarButton"
+                                        text="&#x21BB; Renovar"
+                                        prefWidth="150.0" prefHeight="42.0"
+                                        style="-fx-background-color: linear-gradient(to right, #2980b9, #3498db); -fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold; -fx-background-radius: 21; -fx-cursor: hand;" />
+                                <Button fx:id="devolverButton"
+                                        text="&#x2713; Devolver"
+                                        prefWidth="150.0" prefHeight="42.0"
+                                        style="-fx-background-color: linear-gradient(to right, #e74c3c, #c0392b); -fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold; -fx-background-radius: 21; -fx-cursor: hand;" />
+                                <Button fx:id="cancelarReservaButton"
+                                        text="&#x2717; Cancelar Reserva"
+                                        prefWidth="180.0" prefHeight="42.0"
+                                        style="-fx-background-color: linear-gradient(to right, #f39c12, #e67e22); -fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold; -fx-background-radius: 21; -fx-cursor: hand;" />
+                                <Button fx:id="voltarButton"
+                                        text="&#x2190; Voltar"
+                                        prefWidth="110.0" prefHeight="42.0"
+                                        style="-fx-background-color: #636e72; -fx-text-fill: white; -fx-font-size: 14px; -fx-background-radius: 21; -fx-cursor: hand;" />
+                            </children>
+                        </HBox>
+
+                        <Label fx:id="resultadoLabel"
+                               style="-fx-font-size: 14px; -fx-font-weight: bold;" />
+                    </children>
+                </VBox>
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>

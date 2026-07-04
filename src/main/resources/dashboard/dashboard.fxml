@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.aula.view.DashboardController"
+            prefHeight="800.0" prefWidth="1000.0">
+    <children>
+        <VBox spacing="0.0"
+              AnchorPane.topAnchor="0.0" AnchorPane.bottomAnchor="0.0"
+              AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0">
+            <children>
+                <!-- Header -->
+                <VBox style="-fx-background-color: linear-gradient(to right, #667eea, #764ba2);"
+                      spacing="10.0">
+                    <padding>
+                        <Insets top="30" right="40" bottom="30" left="40"/>
+                    </padding>
+                    <children>
+                        <Label fx:id="bemVindoLabel"
+                               style="-fx-font-size: 32px; -fx-font-weight: bold; -fx-text-fill: white;"
+                               text="Bem-vindo!" />
+                        <HBox spacing="30.0">
+                            <children>
+                                <Label fx:id="categoriaLabel"
+                                       style="-fx-font-size: 16px; -fx-text-fill: rgba(255,255,255,0.9);"
+                                       text="Categoria: " />
+                                <Label fx:id="limiteLabel"
+                                       style="-fx-font-size: 16px; -fx-text-fill: rgba(255,255,255,0.9);"
+                                       text="Limite: " />
+                            </children>
+                        </HBox>
+                    </children>
+                </VBox>
+
+                <!-- Content -->
+                <VBox spacing="25.0"
+                      style="-fx-background-color: #f0f2f5;">
+                    <padding>
+                        <Insets top="40" right="60" bottom="40" left="60"/>
+                    </padding>
+                    <children>
+                        <Label text="Operações"
+                               style="-fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #2d3436;" />
+
+                        <HBox spacing="25.0">
+                            <children>
+                                <!-- Empréstimo -->
+                                <VBox spacing="12.0"
+                                      style="-fx-background-color: white; -fx-padding: 25; -fx-background-radius: 15; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 5);"
+                                      prefWidth="200.0" prefHeight="180.0"
+                                      alignment="CENTER">
+                                    <children>
+                                        <Label text="📚"
+                                               style="-fx-font-size: 40px;" />
+                                        <Label text="Empréstimo"
+                                               style="-fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: #2d3436;" />
+                                        <Label text="Retirar item"
+                                               style="-fx-font-size: 12px; -fx-text-fill: #636e72;" />
+                                        <Button fx:id="emprestimoButton"
+                                                text="Acessar"
+                                                prefWidth="140.0" prefHeight="35.0"
+                                                style="-fx-background-color: #667eea; -fx-text-fill: white; -fx-font-size: 13px; -fx-background-radius: 18; -fx-cursor: hand;" />
+                                    </children>
+                                </VBox>
+
+                                <!-- Reserva -->
+                                <VBox spacing="12.0"
+                                      style="-fx-background-color: white; -fx-padding: 25; -fx-background-radius: 15; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 5);"
+                                      prefWidth="200.0" prefHeight="180.0"
+                                      alignment="CENTER">
+                                    <children>
+                                        <Label text="📋"
+                                               style="-fx-font-size: 40px;" />
+                                        <Label text="Reserva"
+                                               style="-fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: #2d3436;" />
+                                        <Label text="Reservar item"
+                                               style="-fx-font-size: 12px; -fx-text-fill: #636e72;" />
+                                        <Button fx:id="reservaButton"
+                                                text="Acessar"
+                                                prefWidth="140.0" prefHeight="35.0"
+                                                style="-fx-background-color: #11998e; -fx-text-fill: white; -fx-font-size: 13px; -fx-background-radius: 18; -fx-cursor: hand;" />
+                                    </children>
+                                </VBox>
+
+                                <!-- Meus Livros -->
+                                <VBox spacing="12.0"
+                                      style="-fx-background-color: white; -fx-padding: 25; -fx-background-radius: 15; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 5);"
+                                      prefWidth="200.0" prefHeight="180.0"
+                                      alignment="CENTER">
+                                    <children>
+                                        <Label text="📖"
+                                               style="-fx-font-size: 40px;" />
+                                        <Label text="Meus Livros"
+                                               style="-fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: #2d3436;" />
+                                        <Label text="Empréstimos e reservas"
+                                               style="-fx-font-size: 12px; -fx-text-fill: #636e72;" />
+                                        <Button fx:id="devolucaoButton"
+                                                text="Acessar"
+                                                prefWidth="140.0" prefHeight="35.0"
+                                                style="-fx-background-color: #eb3349; -fx-text-fill: white; -fx-font-size: 13px; -fx-background-radius: 18; -fx-cursor: hand;" />
+                                    </children>
+                                </VBox>
+
+                                <!-- Itens -->
+                                <VBox spacing="12.0"
+                                      style="-fx-background-color: white; -fx-padding: 25; -fx-background-radius: 15; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 5);"
+                                      prefWidth="200.0" prefHeight="180.0"
+                                      alignment="CENTER">
+                                    <children>
+                                        <Label text="📖"
+                                               style="-fx-font-size: 40px;" />
+                                        <Label text="Catálogo"
+                                               style="-fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: #2d3436;" />
+                                        <Label text="Ver itens"
+                                               style="-fx-font-size: 12px; -fx-text-fill: #636e72;" />
+                                        <Button fx:id="itensButton"
+                                                text="Acessar"
+                                                prefWidth="140.0" prefHeight="35.0"
+                                                style="-fx-background-color: #f39c12; -fx-text-fill: white; -fx-font-size: 13px; -fx-background-radius: 18; -fx-cursor: hand;" />
+                                    </children>
+                                </VBox>
+
+                                <!-- Cadastro -->
+                                <VBox spacing="12.0"
+                                      style="-fx-background-color: white; -fx-padding: 25; -fx-background-radius: 15; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 5);"
+                                      prefWidth="200.0" prefHeight="180.0"
+                                      alignment="CENTER">
+                                    <children>
+                                        <Label text="👤"
+                                               style="-fx-font-size: 40px;" />
+                                        <Label text="Cadastro"
+                                               style="-fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: #2d3436;" />
+                                        <Label text="Novo membro"
+                                               style="-fx-font-size: 12px; -fx-text-fill: #636e72;" />
+                                        <Button fx:id="cadastroButton"
+                                                text="Acessar"
+                                                prefWidth="140.0" prefHeight="35.0"
+                                                style="-fx-background-color: #f5576c; -fx-text-fill: white; -fx-font-size: 13px; -fx-background-radius: 18; -fx-cursor: hand;" />
+                                    </children>
+                                </VBox>
+
+                                <!-- Membros -->
+                                <VBox spacing="12.0"
+                                      style="-fx-background-color: white; -fx-padding: 25; -fx-background-radius: 15; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 5);"
+                                      prefWidth="200.0" prefHeight="180.0"
+                                      alignment="CENTER">
+                                    <children>
+                                        <Label text="👥"
+                                               style="-fx-font-size: 40px;" />
+                                        <Label text="Membros"
+                                               style="-fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: #2d3436;" />
+                                        <Label text="Ver cadastrados"
+                                               style="-fx-font-size: 12px; -fx-text-fill: #636e72;" />
+                                        <Button fx:id="membrosButton"
+                                                text="Acessar"
+                                                prefWidth="140.0" prefHeight="35.0"
+                                                style="-fx-background-color: #8e44ad; -fx-text-fill: white; -fx-font-size: 13px; -fx-background-radius: 18; -fx-cursor: hand;" />
+                                    </children>
+                                </VBox>
+                            </children>
+                        </HBox>
+
+                        <!-- Logout -->
+                        <HBox alignment="CENTER_RIGHT">
+                            <children>
+                                <Button fx:id="logoutButton"
+                                        text="🚪 Sair"
+                                        prefWidth="100.0" prefHeight="35.0"
+                                        style="-fx-background-color: #636e72; -fx-text-fill: white; -fx-font-size: 13px; -fx-background-radius: 18; -fx-cursor: hand;" />
+                            </children>
+                        </HBox>
+                    </children>
+                </VBox>
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>

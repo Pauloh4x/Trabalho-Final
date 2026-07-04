@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.aula.view.ConsultaItensController"
+            prefHeight="700.0" prefWidth="1000.0">
+    <children>
+        <VBox spacing="0.0"
+              AnchorPane.topAnchor="0.0" AnchorPane.bottomAnchor="0.0"
+              AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0">
+            <children>
+                <VBox style="-fx-background-color: linear-gradient(to bottom, #f39c12, #e67e22);"
+                      spacing="10.0">
+                    <padding>
+                        <Insets top="25" right="30" bottom="25" left="30"/>
+                    </padding>
+                    <children>
+                        <Label text="📖 Catálogo de Itens"
+                               style="-fx-font-size: 28px; -fx-font-weight: bold; -fx-text-fill: white;" />
+                        <Label text="Todos os itens disponíveis no acervo"
+                               style="-fx-font-size: 14px; -fx-text-fill: rgba(255,255,255,0.8);" />
+                    </children>
+                </VBox>
+
+                <VBox spacing="20.0"
+                      style="-fx-background-color: #f0f2f5;">
+                    <padding>
+                        <Insets top="25" right="30" bottom="25" left="30"/>
+                    </padding>
+                    <children>
+                        <TableView fx:id="itensTable"
+                                   prefHeight="450.0"
+                                   style="-fx-background-color: white; -fx-background-radius: 10;">
+                            <columns>
+                                <TableColumn fx:id="idColumn" text="ID" prefWidth="50" />
+                                <TableColumn fx:id="tituloColumn" text="Título" prefWidth="220" />
+                                <TableColumn fx:id="autorColumn" text="Autor" prefWidth="180" />
+                                <TableColumn fx:id="tipoColumn" text="Tipo" prefWidth="100" />
+                                <TableColumn fx:id="anoColumn" text="Ano" prefWidth="60" />
+                                <TableColumn fx:id="multaColumn" text="Multa/Dia" prefWidth="80" />
+                            </columns>
+                        </TableView>
+
+                        <HBox spacing="15.0" alignment="CENTER_LEFT">
+                            <children>
+                                <Button fx:id="adicionarButton"
+                                        text="+ Adicionar Item"
+                                        prefWidth="180.0" prefHeight="42.0"
+                                        style="-fx-background-color: linear-gradient(to right, #27ae60, #2ecc71); -fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold; -fx-background-radius: 21; -fx-cursor: hand;" />
+                                <Button fx:id="editarButton"
+                                        text="✎ Editar Selecionado"
+                                        prefWidth="180.0" prefHeight="42.0"
+                                        style="-fx-background-color: linear-gradient(to right, #3498db, #2980b9); -fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold; -fx-background-radius: 21; -fx-cursor: hand;" />
+                                <Button fx:id="excluirButton"
+                                        text="✗ Excluir Selecionado"
+                                        prefWidth="180.0" prefHeight="42.0"
+                                        style="-fx-background-color: linear-gradient(to right, #e74c3c, #c0392b); -fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold; -fx-background-radius: 21; -fx-cursor: hand;" />
+                                <Button fx:id="voltarButton"
+                                        text="← Voltar"
+                                        prefWidth="120.0" prefHeight="42.0"
+                                        style="-fx-background-color: #636e72; -fx-text-fill: white; -fx-font-size: 14px; -fx-background-radius: 21; -fx-cursor: hand;" />
+                            </children>
+                        </HBox>
+                    </children>
+                </VBox>
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>

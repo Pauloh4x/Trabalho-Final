@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.aula.view.LoginController"
+            prefHeight="800.0" prefWidth="1000.0">
+    <children>
+        <VBox alignment="CENTER" spacing="0.0"
+              AnchorPane.topAnchor="0.0" AnchorPane.bottomAnchor="0.0"
+              AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0">
+            <children>
+                <VBox alignment="CENTER"
+                      style="-fx-background-color: linear-gradient(to right, #667eea, #764ba2);"
+                      prefHeight="250.0">
+                    <children>
+                        <Label text="&#x1F4DA;"
+                               style="-fx-font-size: 60px;" />
+                        <Label text="Sistema de Biblioteca"
+                               style="-fx-font-size: 32px; -fx-font-weight: bold; -fx-text-fill: white;" />
+                        <Label text="Gerenciamento de Acervo Digital"
+                               style="-fx-font-size: 16px; -fx-text-fill: rgba(255,255,255,0.8);" />
+                    </children>
+                </VBox>
+
+                <VBox alignment="CENTER" spacing="20.0"
+                      style="-fx-background-color: #f0f2f5;">
+                    <padding>
+                        <Insets top="40" right="0" bottom="40" left="0"/>
+                    </padding>
+                    <children>
+                        <VBox alignment="CENTER" spacing="20.0"
+                              style="-fx-background-color: white; -fx-padding: 40; -fx-background-radius: 15; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 20, 0, 0, 5);"
+                              prefWidth="400.0">
+                            <children>
+                                <Label text="Entrar"
+                                       style="-fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #2d3436;" />
+
+                                <Label text="Login:"
+                                       style="-fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: #636e72;" />
+                                <TextField fx:id="loginField"
+                                           alignment="CENTER"
+                                           maxWidth="320.0"
+                                           promptText="Digite seu login"
+                                           style="-fx-background-radius: 10; -fx-border-radius: 10; -fx-padding: 15; -fx-font-size: 15px; -fx-border-color: #dfe6e9; -fx-background-color: #f8f9fa;" />
+
+                                <Label text="Senha:"
+                                       style="-fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: #636e72;" />
+                                <PasswordField fx:id="senhaField"
+                                               alignment="CENTER"
+                                               maxWidth="320.0"
+                                               promptText="Digite sua senha"
+                                               style="-fx-background-radius: 10; -fx-border-radius: 10; -fx-padding: 15; -fx-font-size: 15px; -fx-border-color: #dfe6e9; -fx-background-color: #f8f9fa;" />
+
+                                <Button fx:id="entrarButton"
+                                        alignment="CENTER"
+                                        prefWidth="280.0" prefHeight="50.0"
+                                        style="-fx-background-color: linear-gradient(to right, #667eea, #764ba2); -fx-text-fill: white; -fx-font-size: 16px; -fx-font-weight: bold; -fx-background-radius: 25; -fx-cursor: hand;"
+                                        text="Entrar" />
+
+                                <Button fx:id="cadastrarButton"
+                                        alignment="CENTER"
+                                        prefWidth="280.0" prefHeight="45.0"
+                                        style="-fx-background-color: transparent; -fx-border-color: #667eea; -fx-border-width: 2; -fx-text-fill: #667eea; -fx-font-size: 14px; -fx-font-weight: bold; -fx-background-radius: 25; -fx-cursor: hand;"
+                                        text="&#x2795; Criar Conta" />
+                            </children>
+                        </VBox>
+                    </children>
+                </VBox>
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>

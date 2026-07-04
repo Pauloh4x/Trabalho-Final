@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.aula.view.EmprestimoController"
+            prefHeight="700.0" prefWidth="900.0"
+            style="-fx-background-color: #f0f2f5;">
+    <children>
+        <VBox spacing="20.0"
+              AnchorPane.topAnchor="0.0" AnchorPane.bottomAnchor="0.0"
+              AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0"
+              style="-fx-background-color: linear-gradient(to bottom, #667eea, #764ba2);">
+            <padding>
+                <Insets top="30" right="30" bottom="30" left="30"/>
+            </padding>
+            <children>
+                <Label text="📚 Empréstimo de Item"
+                       style="-fx-font-size: 28px; -fx-font-weight: bold; -fx-text-fill: white;" />
+
+                <Label text="Selecione um item da lista para emprestar"
+                       style="-fx-font-size: 14px; -fx-text-fill: rgba(255,255,255,0.8);" />
+
+                <TableView fx:id="itensTable"
+                           prefHeight="400.0"
+                           style="-fx-background-color: white; -fx-background-radius: 10;">
+                    <columns>
+                        <TableColumn fx:id="idColumn" text="ID" prefWidth="40" />
+                        <TableColumn fx:id="tituloColumn" text="Título" prefWidth="200" />
+                        <TableColumn fx:id="autorColumn" text="Autor" prefWidth="150" />
+                        <TableColumn fx:id="tipoColumn" text="Tipo" prefWidth="80" />
+                        <TableColumn fx:id="anoColumn" text="Ano" prefWidth="50" />
+                        <TableColumn fx:id="statusColumn" text="Status" prefWidth="100" />
+                    </columns>
+                </TableView>
+
+                <HBox spacing="15.0" alignment="CENTER_LEFT">
+                    <children>
+                        <Button fx:id="emprestarButton"
+                                text="✓ Emprestar Selecionado"
+                                prefWidth="200.0" prefHeight="45.0"
+                                style="-fx-background-color: white; -fx-text-fill: #667eea; -fx-font-size: 14px; -fx-font-weight: bold; -fx-background-radius: 25; -fx-cursor: hand;"
+                                disable="true" />
+                        <Button fx:id="voltarButton"
+                                text="← Voltar"
+                                prefWidth="120.0" prefHeight="45.0"
+                                style="-fx-background-color: rgba(255,255,255,0.2); -fx-text-fill: white; -fx-font-size: 14px; -fx-background-radius: 20; -fx-cursor: hand;" />
+                    </children>
+                </HBox>
+
+                <Label fx:id="resultadoLabel"
+                       style="-fx-font-size: 14px; -fx-font-weight: bold;" />
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>
